@@ -1,0 +1,7 @@
+name: hermes-model-shortcut
+kind: standalone
+version: 1.0.0
+description: "!m <alias> <prompt> starts a new gateway session on a configured alias and announces the selected model and effort in the thread."
+provides_hooks:
+  - pre_gateway_dispatch
+  - on_session_start

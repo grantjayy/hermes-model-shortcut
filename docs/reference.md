@@ -2,7 +2,7 @@
 
 ## Gateway contract
 
-The tests use Hermes Agent Oren revision `b4035a9d9363c0bce51d123ded8b8aa6bb75ce4f` with Python 3.14. The plugin needs the `pre_gateway_dispatch` and `on_session_start` hooks. It also needs the gateway's authorization, thread delivery, session state, and model rehydration interfaces. The module docstring lists the gateway methods it calls.
+The tests use Hermes Agent Oren revision `2f4b211a8d8865353bce4f5e3d60f965a0e3fc69` with Python 3.14. The plugin needs the `pre_gateway_dispatch` and `on_session_start` hooks. It also needs the gateway's authorization, thread delivery, session state, and model rehydration interfaces. The module docstring lists the gateway methods it calls.
 
 Only messages that create new threads qualify. A Discord message must create an automatic thread. A top-level Slack message acts as its own thread root. The session store must not already have a row for the thread. The gateway handles messages in busy threads before this plugin sees them.
 
